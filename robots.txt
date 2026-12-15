@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nivbenzaken-svg.github.io/smartdesklab/sitemap.xml
